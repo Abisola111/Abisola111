@@ -60,7 +60,7 @@ Practical projects demonstrating data exploration, dashboard development and the
 
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/peace-adaramola-622b572b8/)
 - **GitHub:** [Abisola111](https://github.com/Abisola111)
-- **Email:** [abisolaadaramola9@gmail.com]
+- **Email:** abisolaadaramola9@gmail.com
 
 ---
 
