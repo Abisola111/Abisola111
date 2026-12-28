@@ -1,5 +1,5 @@
- <p align="center">
-  <img src="./wide_professional_banner_design_in_soft_dusty_blue.png" width="100%" alt="Peace Adaramola | Data Analyst">
+<p align="center">
+  <img src="./wide_professional_banner_design_in_soft_dusty_blue%20(1).png" width="100%" alt="Peace Adaramola | Data Analyst">
 </p>
 
 # Peace Adaramola
