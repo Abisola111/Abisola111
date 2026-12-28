@@ -1,31 +1,67 @@
-# Hi, I'm Peace Adaramola 👋
+ <p align="center">
+  <img src="./wide_professional_banner_design_in_soft_dusty_blue.png" width="100%" alt="Peace Adaramola | Data Analyst">
+</p>
 
-### Data Analyst | Data Analytics | Predictive Analytics
+# Peace Adaramola
+### Data Analyst | Business Intelligence | Predictive Analytics
 
-I'm a Data Analyst with practical experience in data cleaning, analysis and data visualisation. I use data to identify patterns, generate insights and support informed decision-making.
+I’m a Data Analyst with experience in data cleaning, validation, exploratory data analysis and data visualisation. I work with structured datasets to identify patterns, generate meaningful insights and support data-driven decision-making.
 
-My experience includes workforce data analysis in a government statistical environment, alongside independent projects involving predictive analytics and machine learning.
+My experience includes workforce data analysis in a public-sector statistical environment, alongside independent projects in data analytics and predictive modelling.
 
-### 🛠️ Technical Skills
+---
 
-- **Data Analysis:** Data Cleaning, Data Validation, Exploratory Data Analysis
-- **Tools:** Microsoft Excel, Python (Pandas), KNIME, Tableau, IBM Cognos Analytics
-- **Database:** SQL (Basic)
-- **Areas of Interest:** Business Intelligence, Predictive Analytics, Machine Learning
+## About Me
 
-### 📊 Featured Projects
+- Experienced in transforming raw data into meaningful insights.
+- Skilled in data cleaning, validation and exploratory analysis.
+- Interested in business intelligence, workforce analytics and predictive analytics.
+- Currently strengthening my skills in SQL, machine learning and advanced analytics.
 
-- Workforce Data Analysis
-- Predictive Workforce Performance Analytics System
-- Business Intelligence and Data Visualisation
+## Technical Skills
 
-### 🎓 Certifications
+**Data Analysis:** Microsoft Excel | Python (Pandas) | KNIME | SQL
 
-- Deloitte Australia Data Analytics Job Simulation – Forage
+**Data Visualisation & Business Intelligence:** Tableau | IBM Cognos Analytics
+
+**Core Competencies:**
+- Data Cleaning and Preparation
+- Data Validation
+- Exploratory Data Analysis (EDA)
+- Statistical Analysis
+- Data Visualisation
+- Predictive Analytics
+
+## Featured Projects
+
+### 1. Manpower Data Analysis and Gender-Based Comparison
+An analytical project examining workforce distribution and comparing male and female personnel across selected workforce characteristics.
+
+**Tools:** Microsoft Excel, Tableau
+
+### 2. Predictive Workforce Performance Analytics System
+A project focused on analysing workforce performance patterns and developing predictive models to support workforce planning and decision-making.
+
+**Tools:** KNIME, Microsoft Excel
+
+### 3. Data Visualisation and Business Intelligence
+Practical projects demonstrating data exploration, dashboard development and the communication of analytical findings.
+
+**Tools:** Tableau, Microsoft Excel
+
+## Certifications & Professional Development
+
 - KNIME Basic Proficiency
+- Deloitte Australia Data Analytics Job Simulation – Forage
 - IBM Data Analyst (In View)
 
-### 🤝 Let's Connect
+
+## Let's Connect
 
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/peace-adaramola-622b572b8/)
-- **Email:** abisolaadaramola9@gmail.com
+- **GitHub:** [Abisola111](https://github.com/Abisola111)
+- **Email:** [abisolaadaramola9@gmail.com]
+
+---
+
+*Turning data into insights and insights into better decisions.*
